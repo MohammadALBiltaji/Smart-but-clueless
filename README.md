@@ -1,20 +1,34 @@
 <p align="center">
-  <img src="Cover Smart But Clueless.jpg" alt="Cover Smart But Clueless.jpg" width="320">
+  <img src="Cover%20Smart%20But%20Clueless.jpg" alt="Smart But Clueless cover" width="320">
 </p>
 
 <h1 align="center">Smart But Clueless</h1>
 <p align="center"><b>A guide to working with LLMs, teaching a mindset, not a prompt.</b><br>
-A sequel to <i>AI for Everybody</i>, by Mohammad AL-Biltaji</p>
+Book 2 of the <i>AI For Everybody</i> series, by Mohammad AL-Biltaji</p>
 
 <p align="center">
-  <a href="Smart But Clueless.pdf"><b>📖 Read the booklet (PDF)</b></a>
+  <a href="Smart%20But%20Clueless.pdf"><b>📖 Read the booklet (PDF)</b></a> · <a href="Smart-But-Clueless-Arabic.pdf"><b>📖 النسخة العربية (PDF)</b></a>
 </p>
 
 ---
 
+## النسخة العربية
+
+<div dir="rtl">
+
+<p align="center"><img src="Smart-But-Clueless-Arabic-Cover.jpg" alt="غلاف ذكي بس مش فاهم عليك" width="220"></p>
+
+<p align="center"><b>«ذكي بس مش فاهم عليك»</b><br>دليل للتعامل مع النماذج اللغوية الكبيرة: نعلّمك طريقة تفكير، لا مجرد أوامر.</p>
+
+<p align="center"><a href="Smart-But-Clueless-Arabic.pdf"><b>📖 اقرأ النسخة العربية (PDF)</b></a></p>
+
+الطبعة العربية الأولى، مترجمة عن النسخة الإنجليزية، بنفس الرخصة. الرقم المعياري الدولي (ISBN) للطبعة العربية قيد الإصدار.
+
+</div>
+
 ## What is this?
 
-A short, free booklet (22 pages) about using LLMs like ChatGPT, Claude or Gemini **well**.
+A short, free booklet about using LLMs like ChatGPT, Claude or Gemini **well**.
 
 It's not a list of magic prompts or "act as an expert" tricks. It teaches a way of thinking: an LLM is *smart* (it has read almost everything) but *clueless* (it knows nothing about you or your situation). Once you understand that, getting good results stops being a mystery.
 
@@ -39,13 +53,28 @@ Every chapter follows the same simple pattern: the idea, a **wrong way** and a *
 - Teachers and professionals who want better results at work
 - Anyone who has felt that an LLM "didn't get it"
 
-If you're new to AI in general, start with *AI for Everybody* (especially Chapter 4, on LLMs), then read this one.
+If you're new to AI in general, start with *AI For Everybody* (especially Chapter 4, on LLMs), then read this one.
+
+## The AI For Everybody series
+
+1. **[AI For Everybody](https://github.com/MohammadALBiltaji/AI-for-everybody-book)**: how AI actually works, in plain English
+2. **Smart But Clueless** (this book): a guide to working with LLMs
+3. **[The Math Behind The Engine](https://github.com/MohammadALBiltaji/The-Math-Behind-The-Engine)**: the math behind AI, taught as a language
+
+## Support the work
+
+This book is free to read here, and it always will be. If you'd like to support it, you can buy a copy from the author's store, [Biji Books on Payhip](https://payhip.com/BijiBooks). Same book, and it helps fund the next one.
 
 ## Feedback
 
 Comments, reviews and suggestions are welcome:
 **biltajimohammad@gmail.com**, or open an [issue](../../issues) on this repo.
+Interested in translating the book or using it in a classroom? Get in touch.
 
 ## License
 
-[CC BY-NC 4.0](LICENSE): free to share, translate and adapt with credit. Not for sale.
+[![CC BY-NC 4.0](https://licensebuttons.net/l/by-nc/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc/4.0/)
+
+© 2026 Mohammad AL-Biltaji. Licensed under [CC BY-NC 4.0](LICENSE): free to share, translate and adapt for non-commercial purposes, with credit. Others may not sell it.
+
+ISBN 978-9923-9607-0-7 · Deposit No. 2026/12/7804 (Department of the National Library, Jordan)
