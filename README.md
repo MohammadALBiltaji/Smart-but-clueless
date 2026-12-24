@@ -12,6 +12,20 @@ Book 2 of the <i>AI For Everybody</i> series, by Mohammad AL-Biltaji</p>
 
 ---
 
+## النسخة العربية
+
+<div dir="rtl">
+
+<p align="center"><img src="Smart-But-Clueless-Arabic-Cover.jpg" alt="غلاف ذكي بس مش فاهم عليك" width="220"></p>
+
+<p align="center"><b>«ذكي بس مش فاهم عليك»</b><br>دليل للتعامل مع النماذج اللغوية الكبيرة: نعلّمك طريقة تفكير، لا مجرد أوامر.</p>
+
+<p align="center"><a href="Smart-But-Clueless-Arabic.pdf"><b>📖 اقرأ النسخة العربية (PDF)</b></a></p>
+
+الطبعة العربية الأولى، مترجمة عن النسخة الإنجليزية، بنفس الرخصة. الرقم المعياري الدولي (ISBN) للطبعة العربية قيد الإصدار.
+
+</div>
+
 ## What is this?
 
 A short, free booklet about using LLMs like ChatGPT, Claude or Gemini **well**.
