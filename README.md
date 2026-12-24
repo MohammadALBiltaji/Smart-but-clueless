@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="cover.png" alt="Cover Smart But Clueless.jpg" width="320">
+  <img src="Cover Smart But Clueless.jpg" alt="Cover Smart But Clueless.jpg" width="320">
 </p>
 
 <h1 align="center">Smart But Clueless</h1>
