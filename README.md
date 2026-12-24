@@ -7,7 +7,7 @@
 A sequel to <i>AI for Everybody</i>, by Mohammad AL-Biltaji</p>
 
 <p align="center">
-  <a href="Smart-But-Clueless.pdf"><b>📖 Read the booklet (PDF)</b></a>
+  <a href="Smart But Clueless.pdf"><b>📖 Read the booklet (PDF)</b></a>
 </p>
 
 ---
